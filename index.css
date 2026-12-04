@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', 'Noto Sans Armenian', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans Armenian', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.studio-backdrop {
+  background-color: #060d1f;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% -5%, rgba(30, 64, 138, 0.42), transparent 72%),
+    radial-gradient(ellipse 50% 35% at 85% 95%, rgba(180, 134, 28, 0.12), transparent 68%);
+}
+
+.hex-frame {
+  position: relative;
+}
+
+.spanish-clickable {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: rgba(212, 175, 55, 0.42);
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1.5px;
+  transition: color 160ms cubic-bezier(0.16, 1, 0.3, 1), text-decoration-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.spanish-clickable:hover {
+  color: #fde68a;
+  text-decoration-color: rgba(253, 230, 138, 0.9);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
